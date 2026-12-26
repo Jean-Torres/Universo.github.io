@@ -1,99 +1,236 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Univers</title> 
-    <link rel="stylesheet" href="./Stylos/stylo.css">
-</head>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Universo — Exploración y Cosmología</title>
+    <link rel="stylesheet" href="./Stylos/stylo.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="contenedor header-inner">
+        <a href="#banner" class="brand">
+          <img
+            src="./imagenes/galaxy.png"
+            alt="Logo de Universo"
+            width="30"
+            height="30"
+          />
+          <span>Universo</span>
+        </a>
 
-<body>
-    <header>
-        <div class="contenedor">
-            
-            <h1 class="galaxy-png"><img src="./imagenes/galaxy.png" style="width: 30px;"> Universo</h1>
-            <input type="checkbox" id="menu-bar">
-            <label for="menu-bar" class="Icon-menu"><img src="./imagenes/circled-menu.png" style="width: 30px;"></label>
+        <input
+          type="checkbox"
+          id="menu-bar"
+          class="menu-toggle"
+          aria-label="Abrir menú"
+        />
+        <label for="menu-bar" class="icon-menu">
+          <img
+            src="./imagenes/circled-menu.png"
+            alt="Menú"
+            width="28"
+            height="28"
+          />
+        </label>
 
-            <nav class="menu">
-                <a href="#banner">Inicio</a>
-                <a href="#bienvenida">Noticias</a>
-                <a href="#info">Cientificos</a>
-                <a href="footer">Creador</a>
-            </nav>
-        </div>
+        <nav class="menu" aria-label="Navegación principal">
+          <a href="#banner">Inicio</a>
+          <a href="#bienvenida">Explorar</a>
+          <a href="#blog">Noticias</a>
+          <a href="#info">Científicos</a>
+          <a href="#footer">Contacto</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-        <section id="banner">
-            <img src="./imagenes/agujero_negro.jpg">
-            <div class="contenedor">
-                <h2>Permitete explorar el cosmo...</h2>
-                <p>¿Qué es lo mas grandioso del cosmo que conoces?</p>
-                <a href="#">Leer más</a>
-            </div>
-
-        </section>
-
-        <section id="bienvenida">
-            <h2>Bienvenido a Vuestra pagina</h2>
-            <p style="margin-left: 140px; margin-right: 140px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia, voluptas enim atque blanditiis facilis deserunt quia in et animi! Nostrum praesentium temporibus dolore asperiores ut. Suscipit, dolore enim? Nemo, atque!</p>
-        </section>
-
-        <section id="blog">
-            <h3>Noticias.</h3>
-            <div class="contenedor">
-                <article>
-                    <img src="./imagenes/arn_asteroide.jpg">
-                    <h4 style="font-size: 14px;">Hayan letra del arn en muestra de un asteroide </h4>
-                </article>
-                <article>
-                    <img src="./imagenes/traje_nasa.jpg">
-                    <h4>Nuevo traje espacial de la nasa</h4>
-                </article>
-                <article>
-                    <img src="./imagenes/strella_de_neutrones.jpg">
-                    <h4>Estrella de neutrones</h4>
-                </article>
-            </div>
-        </section>
-
-        <section id="info">
-            <h3>Somos el medio para que el cosmos se conozca a sí mismo.</h3>
-            <div class="contenedor">
-                <div class="info-universo">
-                    <img src="./imagenes/Stephen Hawking.jfif">
-                    <h4>Stephen Hawking</h4>
-                </div>
-                <div class="info-universo">
-                    <img src="./imagenes/albert-einstein.jpg">
-                    <h4>Albert Einstein</h4>
-                </div>
-                <div class="info-universo">
-                    <img src="./imagenes/Marie-Curie.jpg">
-                    <h4>Marie Curie
-
-                    </h4>
-                </div>
-                <div class="info-universo">
-                    <img src="./imagenes/galileo.jfif">
-                    <h4>Galileo Galilei</h4>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <div class="contenedor">
-            <p class="copy">Universo &copy; 2023</p>
-            <div class="sociales">
-                <a class="icon-facebook" href="https://www.facebook.com/NASA/?locale=es_LA"><img src="./imagenes/facebook.png" style="width: 25px; margin-top: 5px;"></a>
-                <a class="icon-twintter" href="https://twitter.com/NASA_es"><img src="./imagenes/twitter.png" style="width: 25px; margin-top: 5px;"></a>
-                <a class="icon-instagram" href="https://www.instagram.com/nasa/?hl=es"><img src="./imagenes/instagram.png" style="width: 25px; margin-top: 5px;"></a>
-                <a class="icon-youtube" href="https://youtu.be/v90tjs5NhQ0"><img src="./imagenes/youtube.png" style="width: 25px; margin-top: 5px;"></a>
-            </div>
+      <section id="banner" class="hero">
+        <img
+          src="./imagenes/agujero_negro.jpg"
+          alt="Representación de un agujero negro"
+          class="hero-bg"
+        />
+        <div class="hero-overlay"></div>
+        <div class="contenedor hero-content">
+          <span class="badge">Cosmología & Astronomía</span>
+          <h1>Permítete explorar el cosmos</h1>
+          <p>
+            ¿Qué es lo más grandioso del universo que conoces? Descubre
+            hallazgos recientes y a las mentes que descifraron sus leyes.
+          </p>
+          <div class="hero-actions">
+            <a href="#blog" class="btn btn-primary">Ver noticias</a>
+            <a href="#info" class="btn btn-ghost">Conocer científicos</a>
+          </div>
         </div>
-    </footer>
-</body>
+      </section>
 
+      <section id="bienvenida" class="section intro">
+        <div class="contenedor">
+          <p class="eyebrow">Observatorio digital</p>
+          <h2>Bienvenido a Universo</h2>
+          <p class="lead">
+            Un espacio dedicado a la divulgación astronómica: desde la química
+            en asteroides y los nuevos trajes espaciales hasta la física extrema
+            de las estrellas de neutrones.
+          </p>
+        </div>
+      </section>
+
+      <section id="blog" class="section">
+        <div class="contenedor">
+          <div class="section-header">
+            <p class="eyebrow">Actualidad cósmica</p>
+            <h3>Noticias destacadas</h3>
+          </div>
+
+          <div class="grid-noticias">
+            <article class="card">
+              <div class="card-media">
+                <img
+                  src="./imagenes/arn_asteroide.jpg"
+                  alt="Muestra de asteroide con compuestos de ARN"
+                />
+              </div>
+              <div class="card-body">
+                <span class="tag">Astrobiología</span>
+                <h4>Hallan bases de ARN en muestras de un asteroide</h4>
+                <p>
+                  Nuevos análisis sugieren que los bloques fundamentales de la
+                  vida pudieron formarse en el espacio profundo.
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img
+                  src="./imagenes/traje_nasa.jpg"
+                  alt="Nuevo traje espacial de la NASA"
+                />
+              </div>
+              <div class="card-body">
+                <span class="tag">Exploración</span>
+                <h4>Nuevo traje espacial de la NASA</h4>
+                <p>
+                  Diseñado para mayor movilidad y resistencia térmica en las
+                  próximas misiones a la superficie lunar.
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img
+                  src="./imagenes/strella_de_neutrones.jpg"
+                  alt="Estrella de neutrones"
+                />
+              </div>
+              <div class="card-body">
+                <span class="tag">Astrofísica</span>
+                <h4>Estrella de neutrones</h4>
+                <p>
+                  Uno de los objetos más densos del cosmos, capaz de concentrar
+                  la masa de una estrella en pocos kilómetros.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="info" class="section scientists">
+        <div class="contenedor">
+          <div class="section-header center">
+            <p class="eyebrow">Legado científico</p>
+            <h3>“Somos el medio para que el cosmos se conozca a sí mismo.”</h3>
+          </div>
+
+          <div class="grid-cientificos">
+            <div class="scientist-card">
+              <div class="avatar-ring">
+                <img
+                  src="./imagenes/Stephen Hawking.jfif"
+                  alt="Stephen Hawking"
+                />
+              </div>
+              <h4>Stephen Hawking</h4>
+              <span>Agujeros negros y cosmología</span>
+            </div>
+
+            <div class="scientist-card">
+              <div class="avatar-ring">
+                <img
+                  src="./imagenes/albert-einstein.jpg"
+                  alt="Albert Einstein"
+                />
+              </div>
+              <h4>Albert Einstein</h4>
+              <span>Relatividad y espacio-tiempo</span>
+            </div>
+
+            <div class="scientist-card">
+              <div class="avatar-ring">
+                <img src="./imagenes/Marie-Curie.jpg" alt="Marie Curie" />
+              </div>
+              <h4>Marie Curie</h4>
+              <span>Radiactividad y física nuclear</span>
+            </div>
+
+            <div class="scientist-card">
+              <div class="avatar-ring">
+                <img src="./imagenes/galileo.jfif" alt="Galileo Galilei" />
+              </div>
+              <h4>Galileo Galilei</h4>
+              <span>Astronomía observacional</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="site-footer">
+      <div class="contenedor footer-inner">
+        <div>
+          <p class="footer-brand">Universo</p>
+          <p class="copy">Universo &copy; 2026 — Exploración del cosmos</p>
+        </div>
+        <div class="sociales">
+          <a
+            href="https://www.facebook.com/profile.php?id=61577374110940&locale=es_LA"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook de la NASA"
+          >
+            <img src="./imagenes/facebook.png" alt="" width="22" height="22" />
+          </a>
+          <a
+            href="https://twitter.com/NASA_es"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Twitter/X de la NASA"
+          >
+            <img src="./imagenes/twitter.png" alt="" width="22" height="22" />
+          </a>
+          <a
+            href="https://www.instagram.com/nasa/?hl=es"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram de la NASA"
+          >
+            <img src="./imagenes/instagram.png" alt="" width="22" height="22" />
+          </a>
+          <a
+            href="https://youtu.be/v90tjs5NhQ0"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube de la NASA"
+          >
+            <img src="./imagenes/youtube.png" alt="" width="22" height="22" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
